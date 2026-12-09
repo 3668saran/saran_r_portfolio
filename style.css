@@ -1,399 +1,577 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Saran R | Dashboard</title>
-
-    <link rel="stylesheet" href="style.css">
-
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <script src="https://unpkg.com/lucide@latest"></script>
-</head>
-
-<body>
-
-<div class="dashboard">
-
-    <!-- SIDEBAR -->
-    <aside class="sidebar" id="sidebar">
-
-        <div class="logo">
-            <span class="logo-icon">S</span>
-            <span>SARAN<span class="orange">.</span></span>
-        </div>
-
-        <div class="menu-title">MENU</div>
-
-        <nav>
-            <a href="#overview" class="nav-link active">
-                <i data-lucide="layout-dashboard"></i>
-                Overview
-            </a>
-
-            <a href="#about" class="nav-link">
-                <i data-lucide="user"></i>
-                About Me
-            </a>
-
-            <a href="#skills" class="nav-link">
-                <i data-lucide="code"></i>
-                My Skills
-            </a>
-
-            <a href="#projects" class="nav-link">
-                <i data-lucide="folder"></i>
-                Projects
-            </a>
-
-            <a href="#contact" class="nav-link">
-                <i data-lucide="mail"></i>
-                Contact
-            </a>
-        </nav>
-
-        <div class="sidebar-bottom">
-            <div class="mini-profile">
-                <img src="saran-profile.jpg" alt="Saran">
-                <div>
-                    <h4>Saran R</h4>
-                    <p>Student Developer</p>
-                </div>
-            </div>
-        </div>
-
-    </aside>
-
-
-    <!-- MAIN CONTENT -->
-    <main class="main-content" id="overview">
-
-        <header class="topbar">
-
-            <button class="menu-toggle" id="menuToggle">
-                <i data-lucide="menu"></i>
-            </button>
-
-            <div>
-                <p class="breadcrumb">Pages / Dashboard</p>
-                <h2>Dashboard</h2>
-            </div>
-
-            <div class="top-actions">
-                <span class="status">
-                    <span class="status-dot"></span>
-                    Available for opportunities
-                </span>
-
-                <a href="https://github.com/3668saran" target="_blank" class="github-btn">
-                    <i data-lucide="github"></i>
-                    GitHub
-                </a>
-            </div>
-
-        </header>
-
-
-        <!-- WELCOME -->
-        <section class="welcome-card">
-
-            <div class="welcome-text">
-                <p class="small-heading">WELCOME TO MY SPACE</p>
-
-                <h1>Hello, I'm <span>Saran R.</span></h1>
-
-                <p>
-                    A Computer Science Engineering student passionate
-                    about technology, creativity and building digital experiences.
-                </p>
-
-                <a href="#projects" class="primary-btn">
-                    Explore My Work
-                    <i data-lucide="arrow-up-right"></i>
-                </a>
-            </div>
-
-            <div class="welcome-decoration">
-                <div class="circle circle-one"></div>
-                <div class="circle circle-two"></div>
-                <div class="welcome-symbol">&lt;/&gt;</div>
-            </div>
-
-        </section>
-
-
-        <!-- STATISTICS -->
-        <section class="stats-grid">
-
-            <div class="stat-card">
-                <div class="stat-icon purple">
-                    <i data-lucide="graduation-cap"></i>
-                </div>
-                <p>Education</p>
-                <h2>1st Year</h2>
-                <span>CSE Student</span>
-            </div>
-
-            <div class="stat-card">
-                <div class="stat-icon orange-bg">
-                    <i data-lucide="code-2"></i>
-                </div>
-                <p>Technologies</p>
-                <h2>04+</h2>
-                <span>Learning & Exploring</span>
-            </div>
-
-            <div class="stat-card">
-                <div class="stat-icon green">
-                    <i data-lucide="folder-code"></i>
-                </div>
-                <p>Projects</p>
-                <h2>My Work</h2>
-                <span>Building my portfolio</span>
-            </div>
-
-            <div class="stat-card">
-                <div class="stat-icon blue">
-                    <i data-lucide="target"></i>
-                </div>
-                <p>Focus</p>
-                <h2>Creative</h2>
-                <span>Always learning</span>
-            </div>
-
-        </section>
-
-
-        <!-- ABOUT -->
-        <section class="content-grid" id="about">
-
-            <div class="panel about-panel">
-
-                <div class="section-heading">
-                    <div>
-                        <p class="small-heading">INTRODUCTION</p>
-                        <h2>About Me</h2>
-                    </div>
-                    <i data-lucide="user-round"></i>
-                </div>
-
-                <p class="about-description">
-                    I'm Saran R, a first-year Computer Science Engineering
-                    student at SNS College of Technology.
-
-                    I enjoy exploring programming, web development,
-                    app development, UI/UX design and graphic design.
-                    My goal is to learn new technologies and create
-                    meaningful digital experiences.
-                </p>
-
-                <div class="info-row">
-                    <span>College</span>
-                    <strong>SNS College of Technology</strong>
-                </div>
-
-                <div class="info-row">
-                    <span>Department</span>
-                    <strong>Computer Science Engineering</strong>
-                </div>
-
-                <div class="info-row">
-                    <span>Year</span>
-                    <strong>First Year</strong>
-                </div>
-
-            </div>
-
-
-            <!-- SKILLS -->
-            <div class="panel skills-panel" id="skills">
-
-                <div class="section-heading">
-                    <div>
-                        <p class="small-heading">MY EXPERTISE</p>
-                        <h2>My Skills</h2>
-                    </div>
-                    <i data-lucide="cpu"></i>
-                </div>
-
-                <div class="skill-item">
-                    <div class="skill-label">
-                        <span>Python</span>
-                        <span>Learning</span>
-                    </div>
-                    <div class="progress">
-                        <div class="progress-fill" style="width:65%"></div>
-                    </div>
-                </div>
-
-                <div class="skill-item">
-                    <div class="skill-label">
-                        <span>Java</span>
-                        <span>Learning</span>
-                    </div>
-                    <div class="progress">
-                        <div class="progress-fill" style="width:50%"></div>
-                    </div>
-                </div>
-
-                <div class="skill-item">
-                    <div class="skill-label">
-                        <span>HTML</span>
-                        <span>Learning</span>
-                    </div>
-                    <div class="progress">
-                        <div class="progress-fill" style="width:75%"></div>
-                    </div>
-                </div>
-
-                <div class="skill-item">
-                    <div class="skill-label">
-                        <span>CSS</span>
-                        <span>Learning</span>
-                    </div>
-                    <div class="progress">
-                        <div class="progress-fill" style="width:65%"></div>
-                    </div>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- PROJECTS -->
-        <section class="panel projects-panel" id="projects">
-
-            <div class="section-heading">
-                <div>
-                    <p class="small-heading">PORTFOLIO</p>
-                    <h2>Featured Projects</h2>
-                </div>
-
-                <a href="https://github.com/3668saran"
-                   target="_blank" class="view-all">
-                    View GitHub
-                    <i data-lucide="arrow-up-right"></i>
-                </a>
-            </div>
-
-            <div class="project-grid">
-
-                <div class="project-card">
-                    <div class="project-top">
-                        <div class="project-icon">
-                            <i data-lucide="globe"></i>
-                        </div>
-                        <span>01</span>
-                    </div>
-
-                    <h3>Personal Portfolio</h3>
-
-                    <p>
-                        A personal website showcasing my profile,
-                        skills and projects.
-                    </p>
-
-                    <div class="tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                    </div>
-
-                    <a href="https://saranrportfolio-sb8m.vercel.app/"
-                       target="_blank" class="project-link">
-                        View Project <i data-lucide="arrow-up-right"></i>
-                    </a>
-                </div>
-
-
-                <div class="project-card">
-                    <div class="project-top">
-                        <div class="project-icon">
-                            <i data-lucide="layout"></i>
-                        </div>
-                        <span>02</span>
-                    </div>
-
-                    <h3>Dashboard UI</h3>
-
-                    <p>
-                        A modern responsive dashboard interface
-                        designed using web technologies.
-                    </p>
-
-                    <div class="tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>UI Design</span>
-                    </div>
-
-                    <a href="#overview" class="project-link">
-                        Current Page <i data-lucide="arrow-up-right"></i>
-                    </a>
-                </div>
-
-
-                <div class="project-card">
-                    <div class="project-top">
-                        <div class="project-icon">
-                            <i data-lucide="lightbulb"></i>
-                        </div>
-                        <span>03</span>
-                    </div>
-
-                    <h3>Future Projects</h3>
-
-                    <p>
-                        More creative ideas and development
-                        projects coming soon.
-                    </p>
-
-                    <div class="tags">
-                        <span>Python</span>
-                        <span>Java</span>
-                    </div>
-
-                    <a href="https://github.com/3668saran"
-                       target="_blank" class="project-link">
-                        Follow Progress <i data-lucide="arrow-up-right"></i>
-                    </a>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- CONTACT -->
-        <section class="contact-card" id="contact">
-
-            <div>
-                <p class="small-heading">LET'S CONNECT</p>
-                <h2>Have an idea? Let's build something.</h2>
-                <p>Explore my work and connect with me on GitHub.</p>
-            </div>
-
-            <a href="https://github.com/3668saran"
-               target="_blank" class="primary-btn">
-                Connect on GitHub
-                <i data-lucide="arrow-up-right"></i>
-            </a>
-
-        </section>
-
-
-        <footer>
-            <p>© <span id="year"></span> Saran R. Designed with creativity.</p>
-            <p>Made with passion <span class="orange">♥</span></p>
-        </footer>
-
-    </main>
-
-</div>
-
-<script src="script.js"></script>
-
-</body>
-</html>
+:root {
+    --background: #f4f1eb;
+    --white: #fffefa;
+    --black: #191916;
+    --grey: #77756f;
+    --orange: #c86d3c;
+    --border: #dcd8cf;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--background);
+    color: var(--black);
+    font-family: 'DM Sans', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.navbar {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+    background: rgba(244,241,235,.94);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(15px);
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--orange);
+}
+
+.navbar nav {
+    display: flex;
+    gap: 35px;
+}
+
+.navbar nav a {
+    font-size: 12px;
+    color: var(--grey);
+    transition: .3s;
+}
+
+.navbar nav a:hover {
+    color: var(--orange);
+}
+
+.menu-btn {
+    display: none;
+    border: 0;
+    background: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.hero {
+    padding: 35px 8% 30px;
+    min-height: 680px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.hero-top,
+.hero-bottom {
+    display: flex;
+    justify-content: space-between;
+    color: var(--grey);
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.4fr .8fr;
+    align-items: center;
+    gap: 60px;
+    padding: 65px 0;
+}
+
+.eyebrow {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--orange);
+    font-weight: 500;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(55px, 7vw, 95px);
+    line-height: 1.05;
+    letter-spacing: -3px;
+    margin: 25px 0;
+    font-weight: 500;
+}
+
+h1 em,
+.section-title em,
+.contact h2 em {
+    color: var(--orange);
+    font-weight: 500;
+}
+
+.hero-description {
+    max-width: 450px;
+    color: var(--grey);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.button-dark,
+.button-light {
+    padding: 15px 20px;
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.button-dark {
+    background: var(--black);
+    color: white;
+}
+
+.button-light {
+    border: 1px solid var(--border);
+}
+
+.button-dark:hover {
+    background: var(--orange);
+    transform: translateY(-3px);
+}
+
+.button-light:hover {
+    border-color: var(--orange);
+}
+
+.hero-image {
+    max-width: 340px;
+    justify-self: end;
+    width: 100%;
+}
+
+.image-frame {
+    height: 420px;
+    background: #ded8cc;
+    overflow: hidden;
+}
+
+.image-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-caption {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 12px;
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    color: var(--grey);
+}
+
+.section {
+    padding: 110px 8%;
+    border-top: 1px solid var(--border);
+}
+
+.section-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mono {
+    font-family: 'DM Mono', monospace;
+    color: var(--grey);
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 6vw, 75px);
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    margin: 45px 0;
+}
+
+.overview-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 15px;
+}
+
+.overview-card {
+    min-height: 230px;
+    background: var(--white);
+    padding: 25px;
+    border: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: .3s;
+}
+
+.overview-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--orange);
+}
+
+.card-number {
+    font-family: 'DM Mono', monospace;
+    color: var(--orange);
+    font-size: 11px;
+}
+
+.overview-card p {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    color: var(--grey);
+    letter-spacing: 1px;
+}
+
+.overview-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 500;
+}
+
+.overview-card > span:last-child {
+    font-size: 11px;
+    color: var(--grey);
+}
+
+.section-description {
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--grey);
+    margin-top: -25px;
+    margin-bottom: 40px;
+    max-width: 450px;
+}
+
+.skill-list {
+    border-top: 1px solid var(--border);
+}
+
+.skill-item {
+    min-height: 105px;
+    display: grid;
+    grid-template-columns: 70px 1fr 200px 30px;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+    transition: .3s;
+    padding: 10px;
+}
+
+.skill-item:hover {
+    padding-left: 25px;
+    background: var(--white);
+}
+
+.skill-number,
+.skill-type {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--grey);
+}
+
+.skill-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    font-weight: 500;
+}
+
+.skill-arrow {
+    font-size: 22px;
+    color: var(--orange);
+}
+
+.timeline {
+    margin-top: 50px;
+    border-top: 1px solid var(--border);
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 30px;
+    padding: 35px 10px;
+    border-bottom: 1px solid var(--border);
+}
+
+.timeline-date {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--orange);
+}
+
+.timeline-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 500;
+}
+
+.timeline-item p {
+    color: var(--grey);
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.timeline-description {
+    max-width: 500px;
+    line-height: 1.8;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.project-visual {
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 25px;
+    transition: .4s;
+}
+
+.project-card:hover .project-visual {
+    filter: brightness(.94);
+}
+
+.project-visual span {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+}
+
+.project-visual h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    font-weight: 500;
+}
+
+.visual-one {
+    background: #ded3c1;
+}
+
+.visual-two {
+    background: #d6d6ca;
+}
+
+.project-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.project-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 500;
+}
+
+.project-info p {
+    font-size: 11px;
+    color: var(--grey);
+    margin-top: 6px;
+}
+
+.project-info > a {
+    font-size: 25px;
+    color: var(--orange);
+}
+
+.project-category {
+    display: block;
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    color: var(--grey);
+    margin-top: 18px;
+}
+
+.github-link {
+    display: inline-block;
+    margin-top: 45px;
+    font-size: 12px;
+    border-bottom: 1px solid var(--orange);
+    padding-bottom: 8px;
+}
+
+.contact {
+    background: #eae5dc;
+}
+
+.contact h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(50px, 7vw, 85px);
+    font-weight: 500;
+    line-height: 1.1;
+    margin: 45px 0 20px;
+    letter-spacing: -2px;
+}
+
+.contact > p {
+    color: var(--grey);
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+footer {
+    min-height: 100px;
+    padding: 30px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+footer p,
+footer > a:last-child {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    color: var(--grey);
+}
+
+/* REVEAL ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* MOBILE */
+
+@media(max-width: 800px) {
+
+    .navbar {
+        padding: 0 6%;
+        height: 70px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .navbar nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: var(--background);
+        padding: 25px;
+        flex-direction: column;
+        gap: 22px;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .navbar nav.show {
+        display: flex;
+    }
+
+    .hero {
+        padding: 25px 6%;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .hero-image {
+        justify-self: start;
+        max-width: 100%;
+    }
+
+    .image-frame {
+        height: 350px;
+    }
+
+    .section {
+        padding: 80px 6%;
+    }
+
+    .overview-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skill-item {
+        grid-template-columns: 35px 1fr 25px;
+    }
+
+    .skill-type {
+        display: none;
+    }
+
+    .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        padding: 30px 6%;
+        flex-wrap: wrap;
+    }
+}
+
+@media(max-width: 450px) {
+
+    .hero h1 {
+        font-size: 53px;
+    }
+
+    .hero-top,
+    .hero-bottom {
+        font-size: 8px;
+    }
+
+    .section-title {
+        font-size: 48px;
+    }
+
+    .skill-item h3 {
+        font-size: 23px;
+    }
+
+    .project-visual {
+        height: 240px;
+    }
+}
