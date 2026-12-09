@@ -1,244 +1,348 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f4f0e8">
-<title>Saran R — Creative Developer</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saran R | Portfolio</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=DM+Mono&display=swap" rel="stylesheet">
 
-<style>
-:root {
-  --bg: #f4f0e8;
-  --dark: #171713;
-  --muted: #77756d;
-  --accent: #e66c45;
-  --card: #fffdf8;
-}
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
+<body>
 
-body {
-  background: var(--bg);
-  color: var(--dark);
-  font-family: 'DM Sans', sans-serif;
-  overflow-x: hidden;
-}
+<header class="navbar">
+    <a href="#home" class="logo">SARAN<span>®</span></a>
 
-a {
-  color: inherit;
-  text-decoration: none;
-}
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
 
-button {
-  font: inherit;
-  cursor: pointer;
-}
+    <nav class="nav-links">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact ↗</a>
+    </nav>
+</header>
 
-.navbar {
-  height: 85px;
-  padding: 0 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: rgba(244,240,232,.94);
-  backdrop-filter: blur(15px);
-  border-bottom: 1px solid #17171315;
-}
+<main>
 
-.logo {
-  font-size: 24px;
-  font-weight: 800;
-  letter-spacing: -1px;
-}
+<section class="hero section-wrap" id="home">
 
-.logo span {
-  color: var(--accent);
-}
+    <div class="top-label">
+        <span>PORTFOLIO / 2026</span>
+        <span>COIMBATORE, INDIA</span>
+    </div>
 
-.nav-links {
-  display: flex;
-  gap: 27px;
-  font-size: 13px;
-  font-weight: 600;
-}
+    <div class="hero-grid">
 
-.nav-links a:hover {
-  color: var(--accent);
-}
+        <div class="hero-content">
 
-.nav-contact {
-  padding: 12px 21px;
-  background: var(--dark);
-  color: white;
-  border-radius: 30px;
-  font-size: 12px;
-}
+            <p class="eyebrow">COMPUTER SCIENCE STUDENT & CREATIVE THINKER</p>
 
-section {
-  padding: 110px 10%;
-  scroll-margin-top: 80px;
-}
+            <h1>
+                Hi, I'm<br>
+                <em>Saran R.</em>
+            </h1>
 
-.hero {
-  min-height: 680px;
-  display: grid;
-  grid-template-columns: 1.3fr .7fr;
-  align-items: center;
-  gap: 60px;
-}
+            <p class="hero-description">
+                I am a first-year Computer Science Engineering student
+                who loves technology, creativity and building digital
+                experiences.
+            </p>
 
-.eyebrow {
-  text-transform: uppercase;
-  letter-spacing: 3px;
-  font-size: 11px;
-  font-weight: 800;
-  color: var(--accent);
-  margin-bottom: 25px;
-}
+            <div class="hero-buttons">
+                <a href="#work" class="dark-button">Explore my work ↘</a>
+                <a href="#about" class="simple-link">Discover more ↗</a>
+            </div>
 
-h1, h2, h3 {
-  font-family: 'Playfair Display', serif;
-}
+            <div class="hero-stats">
+                <div>
+                    <h3>04</h3>
+                    <span>Core skills</span>
+                </div>
 
-.hero h1 {
-  font-size: clamp(50px, 7vw, 92px);
-  line-height: 1.05;
-  letter-spacing: -3px;
-}
+                <div>
+                    <h3>2026</h3>
+                    <span>My journey begins</span>
+                </div>
+            </div>
 
-.hero h1 span {
-  color: var(--accent);
-}
+        </div>
 
-.hero-description {
-  margin-top: 25px;
-  max-width: 500px;
-  color: var(--muted);
-  line-height: 1.9;
-  font-size: 15px;
-}
+        <div class="hero-image">
+            <img src="saran-profile.jpg" alt="Saran R">
+            <div class="image-note">
+                Curious by nature.<br>
+                Building by learning.
+            </div>
+        </div>
 
-.hero-buttons {
-  display: flex;
-  gap: 15px;
-  margin-top: 35px;
-  flex-wrap: wrap;
-}
+    </div>
 
-.btn {
-  padding: 15px 25px;
-  background: var(--dark);
-  color: white;
-  border-radius: 30px;
-  border: 1px solid var(--dark);
-  transition: .3s;
-  display: inline-block;
-  font-size: 13px;
-  font-weight: 700;
-}
+    <div class="bottom-label">
+        <span>SCROLL TO EXPLORE ↓</span>
+        <span>CODE · DESIGN · IDEAS</span>
+    </div>
 
-.btn:hover {
-  background: var(--accent);
-  border-color: var(--accent);
-  transform: translateY(-4px);
-}
+</section>
 
-.btn-outline {
-  background: transparent;
-  color: var(--dark);
-}
 
-.hero-image {
-  position: relative;
-  max-width: 350px;
-  justify-self: center;
-}
+<section class="intro-strip">
+    <div class="section-wrap">
+        <span>WHAT I LOVE</span>
+        <p>Technology, creative thinking and turning ideas into reality.</p>
+    </div>
+</section>
 
-.hero-image img {
-  width: 100%;
-  height: 440px;
-  object-fit: cover;
-  border-radius: 180px 180px 20px 20px;
-  border: 8px solid white;
-  box-shadow: 15px 20px 50px #00000018;
-}
 
-.image-label {
-  position: absolute;
-  bottom: 25px;
-  left: -35px;
-  background: var(--accent);
-  color: white;
-  padding: 17px 22px;
-  border-radius: 12px;
-  font-size: 12px;
-  font-weight: 700;
-}
+<section class="section-wrap section" id="work">
 
-/* GENERAL HEADINGS */
+    <div class="section-label">
+        <span>01 / MY INTERESTS</span>
+        <span>EXPLORE MY WORLD</span>
+    </div>
 
-.section-title {
-  font-size: clamp(35px, 5vw, 57px);
-  margin-bottom: 20px;
-  letter-spacing: -1.5px;
-}
+    <div class="section-heading">
+        <h2>One mind.<br><em>Many directions.</em></h2>
+        <p>Different interests, one common goal: creating something meaningful.</p>
+    </div>
 
-.section-intro {
-  max-width: 550px;
-  color: var(--muted);
-  line-height: 1.9;
-}
+    <div class="skills">
 
-.center {
-  text-align: center;
-}
+        <button class="skill active"
+            data-title="Web Development"
+            data-description="Learning to create modern websites using HTML, CSS and programming.">
+            <span>01</span>
+            <h3>Web<br>Development</h3>
+            <b>↗</b>
+        </button>
 
-.center .section-intro {
-  margin: auto;
-}
+        <button class="skill"
+            data-title="App Development"
+            data-description="Exploring mobile applications and useful digital solutions.">
+            <span>02</span>
+            <h3>App<br>Development</h3>
+            <b>↗</b>
+        </button>
 
-/* ABOUT */
+        <button class="skill"
+            data-title="UI / UX Design"
+            data-description="Interested in beautiful interfaces and simple user experiences.">
+            <span>03</span>
+            <h3>UI / UX<br>Design</h3>
+            <b>↗</b>
+        </button>
 
-.about {
-  background: var(--dark);
-  color: white;
-}
+        <button class="skill"
+            data-title="Graphic Design"
+            data-description="Exploring visual communication, typography and creative layouts.">
+            <span>04</span>
+            <h3>Graphic<br>Design</h3>
+            <b>↗</b>
+        </button>
 
-.about-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 65px;
-  align-items: center;
-  margin-top: 45px;
-}
+        <button class="skill"
+            data-title="Photography"
+            data-description="Capturing interesting perspectives and creative moments.">
+            <span>05</span>
+            <h3>Photo-<br>graphy</h3>
+            <b>↗</b>
+        </button>
 
-.about-grid p {
-  color: #bcbcb3;
-  line-height: 2;
-  margin-bottom: 18px;
-}
+    </div>
 
-.about-box {
-  padding: 35px;
-  border: 1px solid #ffffff25;
-  border-radius: 18px;
-  background: #ffffff08;
-}
+    <div class="skill-description">
+        <span>MY CURRENT INTEREST</span>
+        <div>
+            <h3 id="skill-title">Web Development</h3>
+            <p id="skill-description">
+                Learning to create modern websites using HTML, CSS and programming.
+            </p>
+        </div>
+    </div>
 
-.about-box h3 {
-  font-size: 27px;
-  margin-bottom: 25px;
-}
+</section>
 
-.about-box div {
+
+<section class="about-section" id="about">
+
+    <div class="section-wrap section">
+
+        <div class="section-label">
+            <span>02 / ABOUT ME</span>
+            <span>THE PERSON BEHIND THE SCREEN</span>
+        </div>
+
+        <div class="about-grid">
+
+            <h2>
+                Curious about<br>
+                <em>how things work.</em>
+            </h2>
+
+            <div class="about-content">
+                <p>
+                    Hello! I am Saran R, a Computer Science Engineering
+                    student at SNS College of Technology.
+                </p>
+
+                <p>
+                    I am currently learning programming and exploring
+                    the creative side of technology. I enjoy discovering
+                    new ideas, developing my skills and building projects.
+                </p>
+
+                <div class="technology">
+                    <span>Python</span>
+                    <span>Java</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="section-wrap section" id="journey">
+
+    <div class="section-label">
+        <span>03 / MY JOURNEY</span>
+        <span>EVERYTHING STARTS SOMEWHERE</span>
+    </div>
+
+    <div class="section-heading">
+        <h2>My learning<br><em>story.</em></h2>
+        <p>A journey of curiosity, practice and continuous improvement.</p>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <span>2026 — PRESENT</span>
+            <div>
+                <h3>Computer Science Engineering</h3>
+                <p>SNS College of Technology — First Year.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <span>CURRENTLY LEARNING</span>
+            <div>
+                <h3>Programming & Development</h3>
+                <p>Python, Java, HTML and CSS.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <span>NEXT CHAPTER</span>
+            <div>
+                <h3>Building More Projects</h3>
+                <p>Learning new technologies and creating meaningful projects.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="project-section">
+
+    <div class="section-wrap section">
+
+        <div class="section-label">
+            <span>04 / MY PROJECTS</span>
+            <span>SELECTED WORK</span>
+        </div>
+
+        <div class="section-heading">
+            <h2>Ideas into<br><em>reality.</em></h2>
+            <p>Here is where my creative and technical journey grows.</p>
+        </div>
+
+        <div class="project-grid">
+
+            <article class="project-card">
+                <div class="project-art">
+                    <span>01 / WEB</span>
+                    <h2>SARAN<br>PORTFOLIO</h2>
+                </div>
+
+                <div class="project-content">
+                    <span>PERSONAL PROJECT</span>
+                    <h3>Personal Portfolio</h3>
+                    <p>A website to introduce myself and showcase my interests.</p>
+
+                    <a href="https://github.com/3668saran/saran_r_portfolio"
+                       target="_blank" rel="noopener noreferrer">
+                       View GitHub ↗
+                    </a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-art second-art">
+                    <span>02 / UPCOMING</span>
+                    <h2>COMING<br>SOON ✳</h2>
+                </div>
+
+                <div class="project-content">
+                    <span>FUTURE PROJECT</span>
+                    <h3>Next Creation</h3>
+                    <p>Something new is coming as I continue learning.</p>
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="contact-section" id="contact">
+
+    <div class="section-wrap contact-content">
+
+        <span>05 / GET IN TOUCH</span>
+
+        <h2>
+            Have an idea?<br>
+            <em>Let's connect.</em>
+        </h2>
+
+        <p>
+            Always interested in learning, connecting and exploring
+            new creative opportunities.
+        </p>
+
+        <a href="https://github.com/3668saran"
+           target="_blank" rel="noopener noreferrer"
+           class="light-button">
+           Find me on GitHub ↗
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<footer class="footer section-wrap">
+    <a href="#home" class="logo">SARAN<span>®</span></a>
+
+    <span>MADE WITH CURIOSITY · © <span id="year"></span></span>
+
+    <a href="#home">BACK TO TOP ↑</a>
+</footer>
+
+</body>
+</html>
