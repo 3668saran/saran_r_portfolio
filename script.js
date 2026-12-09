@@ -1,1 +1,72 @@
-const menu=document.querySelector('.menu');const nav=document.querySelector('.topbar nav');menu.addEventListener('click',()=>nav.classList.toggle('open'));nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));document.getElementById('year').textContent=new Date().getFullYear();const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.section,.contact-inner,.hero-left,.hero-right').forEach(el=>{el.classList.add('reveal');io.observe(el)});
+// =================================
+// SARAN R - PORTFOLIO JAVASCRIPT
+// =================================
+
+// Reveal animation when sections enter the screen
+
+const revealElements = document.querySelectorAll(
+  '.section-heading, .about-card, .info-card, .project-card, .hero-content, .hero-image'
+);
+
+revealElements.forEach(element => {
+  element.classList.add('reveal');
+});
+
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.12
+});
+
+revealElements.forEach(element => {
+  revealObserver.observe(element);
+});
+
+
+// Active navigation link
+
+const sections = document.querySelectorAll('main section[id]');
+const navLinks = document.querySelectorAll('.nav-links a');
+
+const navObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      navLinks.forEach(link => {
+        link.classList.toggle(
+          'active',
+          link.getAttribute('href') === '#' + entry.target.id
+        );
+      });
+    }
+  });
+}, {
+  rootMargin: '-30% 0px -60% 0px'
+});
+
+sections.forEach(section => {
+  navObserver.observe(section);
+});
+
+
+// Footer current year
+
+const footerText = document.querySelector('.footer p');
+
+if (footerText) {
+  footerText.textContent =
+    `Designed with passion by Saran R © ${new Date().getFullYear()}`;
+}
+
+
+// Console welcome message
+
+console.log(
+  '%cWelcome to Saran R Portfolio!',
+  'color: #a855f7; font-size: 20px; font-weight: bold;'
+);
+console.log('Built with HTML, CSS and JavaScript.');
