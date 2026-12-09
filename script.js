@@ -1,27 +1,86 @@
-// Mobile sidebar
-const menuToggle = document.getElementById("menuToggle");
-const sidebar = document.getElementById("sidebar");
+// MOBILE NAVIGATION
 
-menuToggle.addEventListener("click", () => {
-    sidebar.classList.toggle("show");
+const menuBtn = document.getElementById("menuBtn");
+const nav = document.getElementById("nav");
+
+menuBtn.addEventListener("click", () => {
+    nav.classList.toggle("show");
+
+    menuBtn.textContent =
+        nav.classList.contains("show") ? "✕" : "☰";
 });
 
-// Close sidebar after clicking a menu item
-document.querySelectorAll(".nav-link").forEach(link => {
+
+// CLOSE MOBILE MENU
+
+document.querySelectorAll("#nav a").forEach(link => {
+
     link.addEventListener("click", () => {
-        sidebar.classList.remove("show");
-
-        document.querySelectorAll(".nav-link").forEach(item => {
-            item.classList.remove("active");
-        });
-
-        link.classList.add("active");
+        nav.classList.remove("show");
+        menuBtn.textContent = "☰";
     });
+
 });
 
-// Current year
+
+// CURRENT YEAR
+
 document.getElementById("year").textContent =
     new Date().getFullYear();
 
-// Icons
-lucide.createIcons();
+
+// SCROLL REVEAL ANIMATION
+
+const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+        }
+
+    });
+
+}, {
+    threshold: 0.12
+});
+
+document.querySelectorAll(
+    ".section, .overview-card, .skill-item, .project-card, .timeline-item"
+).forEach(element => {
+
+    element.classList.add("reveal");
+    observer.observe(element);
+
+});
+
+
+// NAVIGATION ACTIVE STATE
+
+const sections = document.querySelectorAll("main section[id]");
+const navLinks = document.querySelectorAll("#nav a");
+
+window.addEventListener("scroll", () => {
+
+    let current = "";
+
+    sections.forEach(section => {
+
+        const sectionTop = section.offsetTop - 150;
+
+        if (window.scrollY >= sectionTop) {
+            current = section.getAttribute("id");
+        }
+
+    });
+
+    navLinks.forEach(link => {
+
+        link.classList.toggle(
+            "active",
+            link.getAttribute("href") === "#" + current
+        );
+
+    });
+
+});
