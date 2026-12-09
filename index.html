@@ -1,397 +1,377 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Saran R | Dashboard</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="style.css">
+<title>Saran R — Creative Developer</title>
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <script src="https://unpkg.com/lucide@latest"></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<div class="dashboard">
+<!-- NAVIGATION -->
 
-    <!-- SIDEBAR -->
-    <aside class="sidebar" id="sidebar">
+<header class="navbar">
 
-        <div class="logo">
-            <span class="logo-icon">S</span>
-            <span>SARAN<span class="orange">.</span></span>
-        </div>
+    <a href="#" class="logo">SARAN<span>.</span></a>
 
-        <div class="menu-title">MENU</div>
+    <nav id="nav">
+        <a href="#home">Home</a>
+        <a href="#skills">My Skills</a>
+        <a href="#about">My Story</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
-        <nav>
-            <a href="#overview" class="nav-link active">
-                <i data-lucide="layout-dashboard"></i>
-                Overview
-            </a>
+    <button class="menu-btn" id="menuBtn">☰</button>
 
-            <a href="#about" class="nav-link">
-                <i data-lucide="user"></i>
-                About Me
-            </a>
+</header>
 
-            <a href="#skills" class="nav-link">
-                <i data-lucide="code"></i>
-                My Skills
-            </a>
 
-            <a href="#projects" class="nav-link">
-                <i data-lucide="folder"></i>
-                Projects
-            </a>
+<!-- HERO -->
 
-            <a href="#contact" class="nav-link">
-                <i data-lucide="mail"></i>
-                Contact
-            </a>
-        </nav>
+<main>
 
-        <div class="sidebar-bottom">
-            <div class="mini-profile">
-                <img src="saran-profile.jpg" alt="Saran">
-                <div>
-                    <h4>Saran R</h4>
-                    <p>Student Developer</p>
-                </div>
+<section class="hero" id="home">
+
+    <div class="hero-top">
+        <span>PORTFOLIO / 2026</span>
+        <span>COMPUTER SCIENCE STUDENT</span>
+    </div>
+
+    <div class="hero-content">
+
+        <div class="hero-text">
+
+            <p class="eyebrow">HELLO, I'M SARAN R</p>
+
+            <h1>
+                Creative mind.<br>
+                <em>Curious</em> developer.
+            </h1>
+
+            <p class="hero-description">
+                I'm a Computer Science Engineering student
+                who loves technology, creativity and building
+                beautiful digital experiences.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="button-dark">
+                    Explore my work ↗
+                </a>
+
+                <a href="#about" class="button-light">
+                    My story ↓
+                </a>
             </div>
+
         </div>
 
-    </aside>
+        <div class="hero-image">
+
+            <div class="image-frame">
+                <img src="saran-profile.jpg" alt="Saran R">
+            </div>
+
+            <div class="image-caption">
+                <span>01 / 01</span>
+                <span>THE PERSON BEHIND THE CODE</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="hero-bottom">
+        <span>BASED IN INDIA</span>
+        <span>SCROLL TO EXPLORE ↓</span>
+    </div>
+
+</section>
 
 
-    <!-- MAIN CONTENT -->
-    <main class="main-content" id="overview">
+<!-- DASHBOARD OVERVIEW -->
 
-        <header class="topbar">
+<section class="overview section" id="overview">
 
-            <button class="menu-toggle" id="menuToggle">
-                <i data-lucide="menu"></i>
-            </button>
+    <div class="section-top">
+        <p class="eyebrow">01 — OVERVIEW</p>
+        <span class="mono">A LITTLE ABOUT ME</span>
+    </div>
+
+    <h2 class="section-title">
+        Welcome to my<br>
+        <em>creative space.</em>
+    </h2>
+
+    <div class="overview-grid">
+
+        <div class="overview-card large-card">
+            <span class="card-number">01</span>
+            <p>EDUCATION</p>
+            <h3>Computer Science<br>Engineering</h3>
+            <span>SNS College of Technology</span>
+        </div>
+
+        <div class="overview-card">
+            <span class="card-number">02</span>
+            <p>YEAR</p>
+            <h3>First Year</h3>
+            <span>Student journey</span>
+        </div>
+
+        <div class="overview-card">
+            <span class="card-number">03</span>
+            <p>INTERESTS</p>
+            <h3>Design &<br>Development</h3>
+            <span>Always exploring</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section class="skills section" id="skills">
+
+    <div class="section-top">
+        <p class="eyebrow">02 — WHAT I DO</p>
+        <span class="mono">MY SKILLS</span>
+    </div>
+
+    <h2 class="section-title">
+        My work, one door<br>
+        <em>per skill.</em>
+    </h2>
+
+    <p class="section-description">
+        Different interests. One creative journey.
+        I'm continuously learning and improving.
+    </p>
+
+    <div class="skill-list">
+
+        <div class="skill-item">
+            <span class="skill-number">01</span>
+            <h3>Python</h3>
+            <span class="skill-type">PROGRAMMING</span>
+            <span class="skill-arrow">↗</span>
+        </div>
+
+        <div class="skill-item">
+            <span class="skill-number">02</span>
+            <h3>Java</h3>
+            <span class="skill-type">PROGRAMMING</span>
+            <span class="skill-arrow">↗</span>
+        </div>
+
+        <div class="skill-item">
+            <span class="skill-number">03</span>
+            <h3>HTML & CSS</h3>
+            <span class="skill-type">WEB DEVELOPMENT</span>
+            <span class="skill-arrow">↗</span>
+        </div>
+
+        <div class="skill-item">
+            <span class="skill-number">04</span>
+            <h3>UI/UX Design</h3>
+            <span class="skill-type">DESIGN</span>
+            <span class="skill-arrow">↗</span>
+        </div>
+
+        <div class="skill-item">
+            <span class="skill-number">05</span>
+            <h3>Photography</h3>
+            <span class="skill-type">CREATIVE</span>
+            <span class="skill-arrow">↗</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about section" id="about">
+
+    <div class="section-top">
+        <p class="eyebrow">03 — MY STORY</p>
+        <span class="mono">THE JOURNEY SO FAR</span>
+    </div>
+
+    <h2 class="section-title">
+        Let's go back<br>
+        <em>in time.</em>
+    </h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <span class="timeline-date">2026 — NOW</span>
 
             <div>
-                <p class="breadcrumb">Pages / Dashboard</p>
-                <h2>Dashboard</h2>
-            </div>
-
-            <div class="top-actions">
-                <span class="status">
-                    <span class="status-dot"></span>
-                    Available for opportunities
-                </span>
-
-                <a href="https://github.com/3668saran" target="_blank" class="github-btn">
-                    <i data-lucide="github"></i>
-                    GitHub
-                </a>
-            </div>
-
-        </header>
-
-
-        <!-- WELCOME -->
-        <section class="welcome-card">
-
-            <div class="welcome-text">
-                <p class="small-heading">WELCOME TO MY SPACE</p>
-
-                <h1>Hello, I'm <span>Saran R.</span></h1>
-
-                <p>
-                    A Computer Science Engineering student passionate
-                    about technology, creativity and building digital experiences.
+                <h3>Computer Science Student</h3>
+                <p>SNS College of Technology</p>
+                <p class="timeline-description">
+                    Exploring programming, technology,
+                    design and development.
                 </p>
-
-                <a href="#projects" class="primary-btn">
-                    Explore My Work
-                    <i data-lucide="arrow-up-right"></i>
-                </a>
             </div>
+        </div>
 
-            <div class="welcome-decoration">
-                <div class="circle circle-one"></div>
-                <div class="circle circle-two"></div>
-                <div class="welcome-symbol">&lt;/&gt;</div>
-            </div>
+        <div class="timeline-item">
+            <span class="timeline-date">CURRENTLY</span>
 
-        </section>
-
-
-        <!-- STATISTICS -->
-        <section class="stats-grid">
-
-            <div class="stat-card">
-                <div class="stat-icon purple">
-                    <i data-lucide="graduation-cap"></i>
-                </div>
-                <p>Education</p>
-                <h2>1st Year</h2>
-                <span>CSE Student</span>
-            </div>
-
-            <div class="stat-card">
-                <div class="stat-icon orange-bg">
-                    <i data-lucide="code-2"></i>
-                </div>
-                <p>Technologies</p>
-                <h2>04+</h2>
-                <span>Learning & Exploring</span>
-            </div>
-
-            <div class="stat-card">
-                <div class="stat-icon green">
-                    <i data-lucide="folder-code"></i>
-                </div>
-                <p>Projects</p>
-                <h2>My Work</h2>
-                <span>Building my portfolio</span>
-            </div>
-
-            <div class="stat-card">
-                <div class="stat-icon blue">
-                    <i data-lucide="target"></i>
-                </div>
-                <p>Focus</p>
-                <h2>Creative</h2>
-                <span>Always learning</span>
-            </div>
-
-        </section>
-
-
-        <!-- ABOUT -->
-        <section class="content-grid" id="about">
-
-            <div class="panel about-panel">
-
-                <div class="section-heading">
-                    <div>
-                        <p class="small-heading">INTRODUCTION</p>
-                        <h2>About Me</h2>
-                    </div>
-                    <i data-lucide="user-round"></i>
-                </div>
-
-                <p class="about-description">
-                    I'm Saran R, a first-year Computer Science Engineering
-                    student at SNS College of Technology.
-
-                    I enjoy exploring programming, web development,
-                    app development, UI/UX design and graphic design.
-                    My goal is to learn new technologies and create
-                    meaningful digital experiences.
+            <div>
+                <h3>Learning Web Development</h3>
+                <p>HTML · CSS · JavaScript</p>
+                <p class="timeline-description">
+                    Building websites and learning how
+                    modern digital experiences work.
                 </p>
+            </div>
+        </div>
 
-                <div class="info-row">
-                    <span>College</span>
-                    <strong>SNS College of Technology</strong>
-                </div>
+        <div class="timeline-item">
+            <span class="timeline-date">NEXT CHAPTER</span>
 
-                <div class="info-row">
-                    <span>Department</span>
-                    <strong>Computer Science Engineering</strong>
-                </div>
+            <div>
+                <h3>Future Developer</h3>
+                <p>Learning and creating</p>
+                <p class="timeline-description">
+                    Working towards becoming a creative
+                    developer and designer.
+                </p>
+            </div>
+        </div>
 
-                <div class="info-row">
-                    <span>Year</span>
-                    <strong>First Year</strong>
-                </div>
+    </div>
 
+</section>
+
+
+<!-- PROJECTS -->
+
+<section class="projects section" id="projects">
+
+    <div class="section-top">
+        <p class="eyebrow">04 — SELECTED WORK</p>
+        <span class="mono">MY PROJECTS</span>
+    </div>
+
+    <h2 class="section-title">
+        Things I've<br>
+        <em>created.</em>
+    </h2>
+
+    <div class="project-grid">
+
+        <article class="project-card">
+
+            <div class="project-visual visual-one">
+                <span>01</span>
+                <h3>PORTFOLIO</h3>
             </div>
 
-
-            <!-- SKILLS -->
-            <div class="panel skills-panel" id="skills">
-
-                <div class="section-heading">
-                    <div>
-                        <p class="small-heading">MY EXPERTISE</p>
-                        <h2>My Skills</h2>
-                    </div>
-                    <i data-lucide="cpu"></i>
-                </div>
-
-                <div class="skill-item">
-                    <div class="skill-label">
-                        <span>Python</span>
-                        <span>Learning</span>
-                    </div>
-                    <div class="progress">
-                        <div class="progress-fill" style="width:65%"></div>
-                    </div>
-                </div>
-
-                <div class="skill-item">
-                    <div class="skill-label">
-                        <span>Java</span>
-                        <span>Learning</span>
-                    </div>
-                    <div class="progress">
-                        <div class="progress-fill" style="width:50%"></div>
-                    </div>
-                </div>
-
-                <div class="skill-item">
-                    <div class="skill-label">
-                        <span>HTML</span>
-                        <span>Learning</span>
-                    </div>
-                    <div class="progress">
-                        <div class="progress-fill" style="width:75%"></div>
-                    </div>
-                </div>
-
-                <div class="skill-item">
-                    <div class="skill-label">
-                        <span>CSS</span>
-                        <span>Learning</span>
-                    </div>
-                    <div class="progress">
-                        <div class="progress-fill" style="width:65%"></div>
-                    </div>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- PROJECTS -->
-        <section class="panel projects-panel" id="projects">
-
-            <div class="section-heading">
+            <div class="project-info">
                 <div>
-                    <p class="small-heading">PORTFOLIO</p>
-                    <h2>Featured Projects</h2>
-                </div>
-
-                <a href="https://github.com/3668saran"
-                   target="_blank" class="view-all">
-                    View GitHub
-                    <i data-lucide="arrow-up-right"></i>
-                </a>
-            </div>
-
-            <div class="project-grid">
-
-                <div class="project-card">
-                    <div class="project-top">
-                        <div class="project-icon">
-                            <i data-lucide="globe"></i>
-                        </div>
-                        <span>01</span>
-                    </div>
-
                     <h3>Personal Portfolio</h3>
-
-                    <p>
-                        A personal website showcasing my profile,
-                        skills and projects.
-                    </p>
-
-                    <div class="tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                    </div>
-
-                    <a href="https://saranrportfolio-sb8m.vercel.app/"
-                       target="_blank" class="project-link">
-                        View Project <i data-lucide="arrow-up-right"></i>
-                    </a>
+                    <p>My personal website and digital identity.</p>
                 </div>
 
-
-                <div class="project-card">
-                    <div class="project-top">
-                        <div class="project-icon">
-                            <i data-lucide="layout"></i>
-                        </div>
-                        <span>02</span>
-                    </div>
-
-                    <h3>Dashboard UI</h3>
-
-                    <p>
-                        A modern responsive dashboard interface
-                        designed using web technologies.
-                    </p>
-
-                    <div class="tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>UI Design</span>
-                    </div>
-
-                    <a href="#overview" class="project-link">
-                        Current Page <i data-lucide="arrow-up-right"></i>
-                    </a>
-                </div>
-
-
-                <div class="project-card">
-                    <div class="project-top">
-                        <div class="project-icon">
-                            <i data-lucide="lightbulb"></i>
-                        </div>
-                        <span>03</span>
-                    </div>
-
-                    <h3>Future Projects</h3>
-
-                    <p>
-                        More creative ideas and development
-                        projects coming soon.
-                    </p>
-
-                    <div class="tags">
-                        <span>Python</span>
-                        <span>Java</span>
-                    </div>
-
-                    <a href="https://github.com/3668saran"
-                       target="_blank" class="project-link">
-                        Follow Progress <i data-lucide="arrow-up-right"></i>
-                    </a>
-                </div>
-
+                <a href="https://saranrportfolio-sb8m.vercel.app/"
+                   target="_blank">↗</a>
             </div>
 
-        </section>
+            <span class="project-category">HTML / CSS / JAVASCRIPT</span>
+
+        </article>
 
 
-        <!-- CONTACT -->
-        <section class="contact-card" id="contact">
+        <article class="project-card">
 
-            <div>
-                <p class="small-heading">LET'S CONNECT</p>
-                <h2>Have an idea? Let's build something.</h2>
-                <p>Explore my work and connect with me on GitHub.</p>
+            <div class="project-visual visual-two">
+                <span>02</span>
+                <h3>DASHBOARD</h3>
             </div>
 
-            <a href="https://github.com/3668saran"
-               target="_blank" class="primary-btn">
-                Connect on GitHub
-                <i data-lucide="arrow-up-right"></i>
-            </a>
+            <div class="project-info">
+                <div>
+                    <h3>Dashboard Design</h3>
+                    <p>A clean and responsive interface.</p>
+                </div>
 
-        </section>
+                <a href="#overview">↗</a>
+            </div>
+
+            <span class="project-category">WEB DESIGN</span>
+
+        </article>
+
+    </div>
+
+    <a class="github-link"
+       href="https://github.com/3668saran"
+       target="_blank">
+        Explore more on GitHub ↗
+    </a>
+
+</section>
 
 
-        <footer>
-            <p>© <span id="year"></span> Saran R. Designed with creativity.</p>
-            <p>Made with passion <span class="orange">♥</span></p>
-        </footer>
+<!-- CONTACT -->
 
-    </main>
+<section class="contact section" id="contact">
 
-</div>
+    <div class="section-top">
+        <p class="eyebrow">05 — CONTACT</p>
+        <span class="mono">LET'S CONNECT</span>
+    </div>
+
+    <h2>
+        Have an idea?<br>
+        <em>Let's create it.</em>
+    </h2>
+
+    <p>
+        I'm always interested in learning,
+        connecting and exploring creative ideas.
+    </p>
+
+    <a href="https://github.com/3668saran"
+       target="_blank" class="button-dark">
+        Find me on GitHub ↗
+    </a>
+
+</section>
+
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <a href="#" class="logo">SARAN<span>.</span></a>
+
+    <p>© <span id="year"></span> SARAN R</p>
+
+    <a href="#home">BACK TO TOP ↑</a>
+
+</footer>
+
 
 <script src="script.js"></script>
 
